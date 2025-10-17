@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+     #scrollPercentage-container{
+    height: 10vh;
+    width: 20vw;
+    position: fixed;
+    right:0px;
+    font-size: 5vh;
+    z-index: 9999999;
+} 
+</style>
+
+<body>
+    <div id="scrollPercentage-container"><span id="scrollPercentage">0%</span></div>
+
+    <script>
+            window.addEventListener('scroll', function() {
+        // Get the scroll position
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+
+        // Get the total scrollable height
+        const scrollHeight = document.documentElement.scrollHeight || document.body.scrollHeight;
+
+        // Get the viewport height
+        const clientHeight = document.documentElement.clientHeight || document.body.clientHeight;
+
+        // Calculate the scroll percentage
+        // We subtract clientHeight from scrollHeight because the scrollable area
+        // is the total height minus the currently visible area.
+        const scrollPercentage = (scrollTop / (scrollHeight - clientHeight)) * 100;
+
+        // Round the percentage for display
+        const roundedPercentage = Math.round(scrollPercentage);
+
+        // Update the display element
+        document.getElementById('scrollPercentage').textContent = `${roundedPercentage}%`;
+    });
+    </script>
+</body>
+</html>

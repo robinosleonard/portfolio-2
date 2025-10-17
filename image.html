@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="text.css">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+</head>
+
+<style>
+    *{
+        margin: 0;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #about-1st-container{
+        width: 80vw;
+        height: 100vh;
+        background-color: rgb(255, 101, 101);
+    }
+
+    #about-2nd-container{
+        width: 80vw;
+        height: 1000vh;
+        background-color: rgb(201, 101, 255);
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #profile-header{
+        width: 80vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: aqua;
+    }
+
+    #image-container{
+        height: 70vh;
+        width: 25vw;
+        background-color: aquamarine;
+        position: sticky;
+        top: 15vh;
+
+        animation: fadeIn 2s ease-in-out;
+        animation-timeline: view();
+    }
+
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+            transform: translateY(20vh);
+        }
+        8% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+
+
+    .profile-text{
+        background-color: blueviolet;
+        height: 70vh;
+        width: 80vw;
+        display: flex;
+        justify-content:space-between;
+        align-items: center;
+
+    }
+
+    .right-container{
+        padding-right: 4vw;
+        height: 7vh;
+        width: 45vw;
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        align-items: center;
+    }
+
+    .profile-spacer-50{
+        background-color: rgb(43, 226, 58);
+        height: 50vh;
+        width: 80vw;
+    }
+
+    .profile-spacer-5{
+        background-color: rgb(43, 226, 58);
+        height: 5vh;
+        width: 80vw;
+    }
+
+    #about-3rd-container{
+        width: 80vw;
+        height: 250vh;
+        background-color: rgb(222, 255, 101);
+    }
+
+
+</style>
+<body>
+    <div id="about-1st-container"></div>
+    <div id="about-2nd-container">   
+        <div id=profile-header>
+            <h2 style="position:sticky; top: 50vh; padding-bottom:40vh;" class="sub-title">Who am I?</h2>
+        </div>
+        <div id="image-container">image</div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+        <div class="profile-spacer-50"></div>
+        <div class="profile-text" >
+            <div></div>
+            <div class="sub-title right-container" style="position: sticky; top:4vh;">
+                Education
+            </div> 
+        </div>
+        <div class="profile-spacer-5"></div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+        <div class="profile-spacer-50"></div>
+        <div class="profile-text" >
+            <div></div>
+            <div class="sub-title right-container" style="position: sticky; top:4vh;">
+                Skills
+            </div> 
+        </div>
+        <div class="profile-spacer-5"></div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+        <div class="profile-spacer-50"></div>
+        <div class="profile-text" >
+            <div></div>
+            <div class="sub-title right-container" style="position: sticky; top:4vh;">
+                Experience
+            </div> 
+        </div>
+        <div class="profile-spacer-5"></div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+        <div class="profile-spacer-50"></div>
+        <div class="profile-text" >
+            <div></div>
+            <div class="sub-title right-container" style="position: sticky; top:4vh;">
+                Hobbies, Interests
+            </div> 
+        </div>
+        <div class="profile-spacer-5"></div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+        <div class="profile-spacer-50"></div>
+        <div class="profile-text" >
+            <div></div>
+            <div class="sub-title right-container" style="position: sticky; top:4vh;">
+                Certifications
+            </div> 
+        </div>
+        <div class="profile-spacer-5"></div>
+        <div class="profile-text">
+            <div></div>
+            <div class="description right-container">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorum, ad perspiciatis, eius distinctio sequi error quo similique illo velit, sint facere commodi? Odio, maxime! Consequuntur dolorem doloribus distinctio explicabo aperiam?
+            </div> 
+        </div>
+    </div>
+    <div id="about-3rd-container"></div>
+
+</body>
+</html>

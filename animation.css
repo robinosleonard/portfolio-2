@@ -1,0 +1,139 @@
+.text-gradient:hover{
+        background: linear-gradient(to right, #ffee56, #e6ad63, #ff8750, #e67d63 , #f6fa78, #ffee56);   
+        background-size: 200%;
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation:animate-gradient 3s linear infinite;
+}
+
+li:hover {
+    font-size: 3vh;
+    transition: font-size 0.5s;
+}
+
+#view-portfolio-btn:hover, #scroll:hover,#right-container button:hover , #cv-btn:hover{
+        background: linear-gradient(to right, #ffee56, #e6ad63, #ff8750, #e67d63, #f6fa78 , #ffee56);   
+        background-size: 200%;
+        animation:animate-gradient 3s linear infinite;
+        color: #fff;
+    }
+
+::-webkit-scrollbar{
+    width: .4vw;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(24, 24, 24);
+    border-radius: .2vw;
+}
+
+@keyframes animate-gradient {
+    to{
+        background-position: 200%;
+    }
+}
+
+/* --------------------------------- */
+
+#image-container{
+    animation: fadeIn 2s ease-in-out;
+        animation-timeline: view();
+}
+ @keyframes fadeIn {
+        0% {
+            opacity: 0;
+            transform: translateY(20vh);
+        }
+        30% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+
+/* --------------------------------- */
+
+.fade{
+    animation: fade 2s ease-in-out;
+        animation-timeline: view();
+}
+ @keyframes fade {
+        0% {
+            opacity: 0;
+        }10% {
+            opacity: 0;
+        }
+        35% {
+            opacity: 1;
+        }
+    }
+
+
+
+/* --------------------------------- */
+
+#window { 
+    background-color: rgb(48, 0, 180);
+    animation: scrollScale-1 both;
+    animation-timeline: scroll();
+}
+#card-1{
+    background-color: cadetblue;
+    animation: scrollScale-2 both;
+    animation-timeline: scroll();
+}
+#card-2{
+    background-color: rgb(95, 160, 120);
+    animation: scrollScale-3 both;
+    animation-timeline: scroll();
+}
+#card-3{
+    background-color: rgb(123, 95, 160);
+    animation: scrollScale-4 both;
+    animation-timeline: scroll();
+}
+#card-4{
+    background-color: rgb(143, 160, 95);
+    animation: scrollScale-5 both;
+    animation-timeline: scroll();
+}
+
+@keyframes scrollScale-1 {
+    0%{ scale:.5; }
+    36%{ scale:.5; }
+    42%{ scale:1; }
+    48%{ scale:1; }
+    100%{ scale:0; }
+}
+
+@keyframes scrollScale-2 {
+    0%{ scale:.5; }
+    48%{ scale:.5; }
+    54%{ scale:1; } 
+    60%{ scale:1; }
+    100%{ scale:0; }   
+}
+
+@keyframes scrollScale-3 {
+    0%{ scale:.5; }
+    60%{ scale:.5; }
+    66%{ scale:1; } 
+    72%{ scale:1; }
+    100%{ scale:0; }     
+}
+
+@keyframes scrollScale-4 {
+    0%{ scale:.5; }
+    72%{ scale:.5; }
+    78%{ scale:1; } 
+    84%{ scale:1; }  
+    100%{ scale:0; }  
+}
+
+@keyframes scrollScale-5 {
+    0%{ scale:.5; }
+    84%{ scale:.5; }
+    90%{ scale:1; } 
+    100%{ scale:1; }   
+}
+

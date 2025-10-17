@@ -1,0 +1,62 @@
+*{
+    font-family: 'Poppins';
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+li{
+    list-style: none;
+}
+
+/* -------------------------------- */
+
+.section-title {
+    line-height: 15vh;
+}
+
+span{
+    position: relative;
+}
+
+/* ---------------------------------- */
+
+.title{
+    font-size: 14vh;
+    font-weight: 900;
+    line-height: 15vh;
+}
+
+.sub-title{
+    font-size: 7vh;
+    font-weight: 700;
+}
+
+.clickable{
+    font-size: 3vh;
+    font-weight: 500;
+}
+
+.description{
+    font-size: 1.5vh;
+    font-weight: 300;
+    line-height: 3vh;
+    text-align: justify;
+}
+
+#hero-greetings{
+    font-size: 2vh;
+    font-weight: 500;
+}
+
+.l{
+    font-size: 2.5vh;
+    font-weight: 700;
+}
+
+#view-portfolio-btn, #scroll{
+    font-size: 2vh;
+    font-weight: 700;
+}

@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: white;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+/*  home section------------------------------- */
+
+#home{
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#logo-container{
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 9999999;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1vh;
+    padding: 5vh;
+}
+
+#menu-bar{
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 9999999;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: .5vh;
+    padding: 5vh;
+}
+
+
+#main-container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+}
+
+#hero-container{
+    padding-left: 10vw;
+    width: 70vw;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+#hero-name{
+    height: 15vh;
+    gap: 1vh;
+}
+
+#hero-titles{
+    display: flex;
+    flex-direction: row;
+    gap:2vh;
+    overflow: hidden;
+}
+
+.l{
+    background: white;
+    color: black;
+    border-radius:1vh;
+}
+
+#hero-text{
+    padding-top: 4vh;
+    width: 40vw;
+    overflow: hidden;
+}
+
+#hero-btns{
+    display: flex;
+    flex-direction: row;
+    gap: 1vh;
+    padding-top: 4vh;
+    overflow: hidden;
+    color: black;
+}
+
+#view-portfolio-btn{
+    text-align: center;
+    width: 15vw;
+    background: white;
+    padding: 1vh 2vh;
+    border-radius: 1vh;
+    border-top-left-radius: 3vh;
+    border-bottom-left-radius: 3vh;
+}
+
+#scroll{
+    text-align: center;
+    width: 10vw;
+    background: rgb(255, 255, 255);
+    padding: 1vh 2vh;
+    border-radius: 1vh;
+    border-top-right-radius: 3vh;
+    border-bottom-right-radius: 3vh;
+}
+
+#hero-socials{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10vh;
+    gap: 5vh;
+    overflow: hidden;
+}
+
+.socials{
+    height: 3vh;
+    width: 3vh;
+}
+
+
+#about{
+    width: 100vw;
+    height: 100vh;
+    background: red;
+}
+
+/* contact section--------------------------- */
+
+#contact{
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact-container{
+    width:80vw;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 40vw 40vw  ;
+    grid-template-rows: 20vh 70vh ;
+    grid-template-areas: ' title title '
+                         ' left right ';
+}
+
+#contact-header{ 
+    grid-area:title;
+    padding-top: 3vh;
+}
+
+#left-container{ 
+    grid-area:left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+}
+
+#contact-text{
+    padding-top: 13.5vh;
+    padding-right:2vh;
+    width: 35vw;
+}
+
+#contact-socials{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10vh;
+    gap: 5vh;
+    padding-bottom: 13.5vh;
+    overflow: hidden;
+}
+
+#right-container{ 
+    grid-area:right;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-inputs{
+    width: 35vw;
+    height: 5vh;
+    border: none;
+    border-bottom: 1px solid white;
+    background: transparent;
+    outline: none;
+    padding-left: 1vh;
+    margin-bottom: 2vh;
+    font-weight: 300;
+    font-size: 1.5vh;
+    color: white;
+}
+
+#right-container textarea{
+    height: 20vh;
+    padding-top: 1vh;
+    line-height: 1.5;
+    margin-bottom: 5vh;
+    resize: none;
+}
+
+.contact-inputs::placeholder{
+    color: white;
+    font-weight: 300;
+    font-size: 1.5vh;
+}
+
+#right-container button{
+    width: 8vw;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 3vh;
+    padding: 1vh 2vh;
+    font-weight: 600;
+    font-size: 2vh;
+    cursor: pointer;
+    text-align: center;
+}
+
+
+#contact-footer{ 
+    background-color: rgba(127, 127, 127, 0.5);
+    height: 8vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+
+
+
